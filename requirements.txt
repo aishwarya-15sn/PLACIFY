@@ -1,6 +1,2 @@
-streamlit
-pandas
-numpy
-scikit-learn
-PyPDF2
-PyMuPDF
+# PDF resume extraction
+PyMuPDF>=1.23
