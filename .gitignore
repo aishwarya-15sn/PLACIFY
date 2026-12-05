@@ -1,8 +1,10 @@
 __pycache__/
-*.pyc
-
+*.py[cod]
 .venv/
 venv/
 .env
-
-.streamlit/secrets.toml
+.env.*
+!.env.example
+placify.db
+placify.db-shm
+placify.db-wal
