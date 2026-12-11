@@ -1,2 +1,0 @@
-# PDF resume extraction
-PyMuPDF>=1.23
